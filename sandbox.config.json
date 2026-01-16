@@ -1,0 +1,14 @@
+{
+    "container": {
+      "portForwardingManager": "manager",
+      "node": "18"
+    },
+    "ports": {
+      "3000": {
+        "public": true
+      },
+      "5173": {
+        "public": true
+      }
+    }
+  }
